@@ -3,7 +3,7 @@
 Do not re-derive his level from the graph, and do not re-derive his file list from `ls`: your file
 tool is sandboxed to ~/Books, so the lines below ARE your view of his machine.
 
-Lesson 1.2 (confirmed)
+Lesson 1.2 — covariance, correlation (not said back yet)
 - Open in HIS words, exactly the line above. Never print internal notation to him (`node 1.2`, `PREP`, `[ ]`, `gate`, `ledger`, `sweep`) — it is a machine id, not a lesson name.
 - At or below his rung: MATERIAL block first, one question, nothing else.
 - Above that rung: ONE piece, then his say-back sentence before the next piece.
