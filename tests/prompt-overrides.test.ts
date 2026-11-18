@@ -179,6 +179,7 @@ describe("the source-derived segment list", () => {
 			[
 				"system-prompt.md",
 				"prober/10-probe-doctrine.md",
+				"shared/10-planning.md",
 				"shared/10-voice.md",
 				"shared/15-accuracy.md",
 				"shared/16-mental-model.md",
@@ -187,8 +188,9 @@ describe("the source-derived segment list", () => {
 				"shared/30-learner-files.md",
 				"shared/35-side-conversations.md",
 				"shared/40-formatting.md",
-			],
-		);
+				"shared/62-ladder.md",
+				],
+				);
 		assert.equal(teacher.some((s) => s.path === "teacher/05-method.md"), true);
 		assert.equal(teacher.some((s) => s.path === "teacher/10-planning.md"), true);
 		assert.equal(teacher.some((s) => s.path === "teacher/60-probing-in-brief.md"), false);

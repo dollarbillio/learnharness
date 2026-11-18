@@ -154,7 +154,7 @@ describe("list_propositions", () => {
 		]);
 		const tools = createProberTools({ ...baseCtx, chatStore, graphStore });
 		const out = (await tools.list_propositions!.execute!("tc", { session: "c1" })).details as string;
-		assert.match(out, /2 proposition\(s\) covered in this session:/);
+		assert.match(out, /2 proposition\(s\) DISCUSSED in this session — discussion is not mastery/);
 		assert.match(out, /- Water cycle/);
 		assert.match(out, /- Evaporation/);
 		// The owner ruling: no levels, no dating, never the statement text.
