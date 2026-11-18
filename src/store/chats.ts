@@ -17,6 +17,7 @@ import type { ChatRecord, ChatSettings, ChatSummary, ExtractionRunUsage, ImageSn
 import { CURRENT_CHAT_VERSION } from "../core/contracts.ts";
 import type { LhMessage } from "../core/native-messages.ts";
 import { activeProblemOf, danglingQuestionOf } from "../core/native-messages.ts";
+import { repairPrewatchMessages } from "../core/prewatch-guard.ts";
 import { phaseAt3Lh } from "../core/phases.ts";
 import { removeLeftoverTemps, writeFileAtomicSync } from "./atomic-write.ts";
 
@@ -132,6 +133,11 @@ function listChats(): ChatSummary[] {
 function saveMessages(id: string, messages: LhMessage[]): void {
 	const record = getChat(id);
 	if (!record) throw new Error(`Chat not found: ${id}`);
+	// Pre-watch link guard (defect D1, 2026-11-18): a model that re-types an 11-character video id
+	// sometimes garbles it, and the garbled link is the FIRST thing Derek clicks. This is the one
+	// path every turn-persist takes, so repairing here covers the UI, /api/chats and side chat at
+	// once. It only ever rewrites assistant YouTube links against the live ladder note.
+	messages = repairPrewatchMessages(messages);
 	// Side-delivery watermarks are part of the appended native entries,
 	// so input + updates commit together without mutating thread history.
 	record.messages = messages;
