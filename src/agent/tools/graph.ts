@@ -49,7 +49,7 @@ export function proberGraphTools(ctx: GraphToolContext): Record<string, AgentToo
 			description:
 				"List the sessions of the learner's persistent knowledge graph — every chat or imported-notes file that ever contributed a proposition, most recent first. The map is organized into birth-session clusters (propositions grouped by the session they were first learned in), and session names are those clusters' labels. " +
 				"Each line: the session's name, kind (chat/file), how many propositions were born in it, its dates, and its id — use that id with list_propositions. " +
-				"Reading this first shows what he has already covered and when, before you probe anything.",
+				"Reading this first shows what was DISCUSSED with him and when, before you probe anything. Discussion is not mastery: only an `[x]` row in his mastery ledger proves he holds an idea, and the plan rules in your instructions say what to do when a name here has no ticked rung.",
 			parameters: listSessionsInput,
 			execute: serverExecute("list_sessions", listSessionsInput, async (): Promise<string> => {
 				const sessions = graphSessionIndex(deps);
@@ -65,7 +65,7 @@ export function proberGraphTools(ctx: GraphToolContext): Record<string, AgentToo
 			name: "list_propositions",
 			label: "list_propositions",
 			description:
-				"List the propositions BORN in one knowledge-graph session — what was covered there. " +
+				"List the propositions BORN in one knowledge-graph session — what was DISCUSSED there, not what he mastered. " +
 				"Names only — no statement text, no session contents (owner ruling 2026-09-23: the map's ORGANIZATION is your business, its prose is not).",
 			parameters: listPropositionsInput,
 			execute: serverExecute("list_propositions", listPropositionsInput, async ({ session }): Promise<string> => {
@@ -74,7 +74,7 @@ export function proberGraphTools(ctx: GraphToolContext): Record<string, AgentToo
 					return `No propositions born in session "${session}". Call list_sessions for the current ids.`;
 				}
 				const lines = propositions.map((p) => `- ${p.name}`);
-				return `${propositions.length} proposition(s) covered in this session:\n${lines.join("\n")}`;
+				return `${propositions.length} proposition(s) DISCUSSED in this session — discussion is not mastery: a name below whose ledger rung is not ticked [x] in the mastery ledger must be treated as UNLEARNED, however many times it appears here.\n${lines.join("\n")}`;
 			}),
 		},
 	};
@@ -177,7 +177,7 @@ export function prepareAuditorReview(ctx: GraphToolContext, propositions: readon
 			label: "list_sessions",
 			description:
 				"List the knowledge graph's birth sessions — every chat or imported-notes file that ever contributed a proposition. " +
-				"Each line: name, kind, proposition count, id. Use the id with list_propositions to see what a session covered.",
+				"Each line: name, kind, proposition count, id. Use the id with list_propositions to see what a session discussed.",
 			parameters: Type.Object({}),
 			execute: serverExecute("list_sessions", Type.Object({}), async (): Promise<string> => {
 				const sessions = graphSessionIndex(deps);

@@ -173,7 +173,7 @@ export function useSideThread(chatId: string, messages: readonly LhMessage[], ge
 			...(passage.selector ?? { start: 0, end: passage.text.length, prefix: "", suffix: "" }) }) : undefined;
 		const previous = uncertain.current;
 		const requestId = previous?.segmentId === current.segmentId && previous.text === text && previous.quote === quote
-			? previous.requestId : `ask_${crypto.randomUUID().replaceAll("-", "")}`;
+			? previous.requestId : `ask_${globalThis.crypto?.randomUUID?.().replaceAll("-", "") ?? Math.random().toString(36).slice(2) + Date.now().toString(36)}`; // shortcut: plain-HTTP LAN builds lack crypto.randomUUID (secure-context only); fallback id is fine for request dedupe, upgrade if ids must be unguessable
 		uncertain.current = { segmentId: current.segmentId, text, quote, requestId };
 		connection.current?.controller.abort();
 		const controller = new AbortController(); const token = ++serial.current;

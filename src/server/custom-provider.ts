@@ -79,6 +79,12 @@ function toPiModel(
 		// reasoning_effort on the wire; no thinkingLevelMap → the default
 		// off/minimal/low/medium/high set.
 		reasoning: pin?.reasoning ?? Boolean(model.reasoning),
+		// AI Box (and other strict OpenAI-compatible routers) reject the
+		// "developer" instruction role ("developer is not one of [system,
+		// assistant, user, tool, function]"). pi-ai's baseUrl auto-detection
+		// assumes standard OpenAI and would pick "developer" once reasoning
+		// is true — force the classic "system" role here.
+		compat: { supportsDeveloperRole: false },
 		input: model.image ? ["text", "image"] : ["text"],
 		cost: { input: 0, output: 0, cacheRead: 0, cacheWrite: 0 },
 		contextWindow: pin?.context ?? model.context ?? CUSTOM_MODEL_DEFAULT_CONTEXT_WINDOW,

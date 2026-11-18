@@ -301,7 +301,7 @@ export function parseSideOpenInput(raw: unknown): boolean {
 // ─── threads ─────────────────────────────────────────────────────────────────
 
 export function newSideThreadId(): string {
-	return `side_${Date.now().toString(36)}_${crypto.randomUUID().slice(0, 8)}`;
+	return `side_${Date.now().toString(36)}_${(crypto?.randomUUID?.().slice(0, 8) ?? Math.random().toString(36).slice(2, 10))}`;
 }
 
 export function newSideThread(anchor: SideChatAnchor, at = new Date().toISOString()): SideChatThread {

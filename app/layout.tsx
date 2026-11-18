@@ -36,6 +36,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 			suppressHydrationWarning
 		>
 			<body className="min-h-dvh antialiased">
+		{/* Insecure-context shim: plain-HTTP LAN serving lacks crypto.randomUUID
+			(secure contexts only) and the compiled plugin bundles call it, which
+			aborted every send with "Could not prepare submission". Runs before
+			any module chunk; keep if we ever serve this over https permanently. */}
+		<script dangerouslySetInnerHTML={{ __html: `if(!window.crypto){window.crypto={}}if(!window.crypto.randomUUID){window.crypto.randomUUID=function(){return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0;return (c==='x'?r:(r&0x3|0x8)).toString(16)}})}}` }} />
 			{/* The notification channel rides OUTSIDE everything: sidebar, dock,
 				 and pages all subscribe as the polls retire (push S3, 2026-10-02). */}
 			<ServerEventsProvider>

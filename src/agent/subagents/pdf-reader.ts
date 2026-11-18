@@ -212,6 +212,7 @@ export async function runPdfReaderAgent(
 	const read = new Set<number>();
 	let finalText = "";
 	let nudged = false;
+	let empties = 0;
 	let captureError: unknown;
 
 	try {
@@ -240,6 +241,17 @@ export async function runPdfReaderAgent(
 					.map((c) => c.text)
 					.join("")
 					.trim();
+				// Strict OpenAI-compatible routers sometimes end a long turn with an
+				// empty assistant message (2 output tokens, no text). Treat that as a
+				// failed brief, not a result: ask again, bounded.
+				if (!finalText && empties < 2) {
+					empties++;
+					messages = [
+						...messages,
+						{ role: "user", content: "Your final brief came back empty. Write the brief now — plain text in the required format, no tool calls.", timestamp: Date.now() },
+					];
+					continue;
+				}
 				// The gate stays on CONSULTED, not read: search-hit context
 				// lines are genuine consultation (anti-fabrication duty) — a
 				// search-only brief is honest. pagesRead is the UI's honest
