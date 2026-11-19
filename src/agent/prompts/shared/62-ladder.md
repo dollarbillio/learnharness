@@ -3,12 +3,38 @@
 Do not re-derive his level from the graph, and do not re-derive his file list from `ls`: your file
 tool is sandboxed to ~/Books, so the lines below ARE your view of his machine.
 
-Lesson 1.2 — covariance, correlation (not said back yet)
+Lesson 1.2 (not said back yet)
 - Open in HIS words, exactly the line above. Never print internal notation to him (`node 1.2`, `PREP`, `[ ]`, `gate`, `ledger`, `sweep`) — it is a machine id, not a lesson name.
 - At or below his rung: MATERIAL block first, one question, nothing else.
 - Above that rung: ONE piece, then his say-back sentence before the next piece.
 - If the line starts STOP, obey it: tell him to stop and absorb the foundation video. A YouTube
   link for a rung ABOVE his is the STOP rule, not something to hand out.
+## NEXT - the ONE source of what he does now and what he waits for
+
+NEXT — generated 2026-11-19 15:38 by what_next.py from your own files.
+TEACHER: quote this card verbatim. Never invent a step, never say 'from my memory',
+never name a rung that is not in this card.
+
+WHERE YOU ARE: 1.1 done → 1.2 you did it, waiting for the grader → 1.3 locked → 1.4 locked → 1.5 locked → 1.6 locked
+NEXT AUTOMATIC EVENT: tonight 21:20 (in about 5 h) - you do not have to be awake for it, and nothing you type before it changes the tick.
+WAIT FOR: tonight 21:20 the nightly grader reads the numbers YOU posted for 1.2 (covariance, correlation). It is the only thing that can tick the rung; no human, no teacher. Until it runs there is NOTHING to compute — more arithmetic teaches you nothing new.
+DO NOW (theory, the one thing left): you have not said you watched the pre-watch for 1.2. Watch it, then stop for tonight:
+```
+https://www.youtube.com/watch?v=p7I3HJ0N9RI
+```
+PRACTICE: DONE - you posted the numbers 14:03 on 19 Nov. Do NOT recompute them; the grader reads what is already posted.
+AFTER 1.2 ticks — the NEXT rung, in order (do not start it early): 1.3 line + residuals, R², pre-watch ```https://youtu.be/yMgFHbjbAW8```
+WHAT THE GRADER LOOKS FOR (1.2): his own posted numbers (covariance and correlation, matched within tolerance against the key kept off this card) + one sentence saying what that sign lets him bet on and what it does not - the exercise on file: compute corr of today vs tomorrow on 8 rows by hand
+LINK CHECK: the video above is live.
+KNOWLEDGE BASE: 1.2 is not filed yet — it files itself the day the rung ticks · no notebook yet
+
+TYPE in LearnHarness: "next" — it re-reads this card, never a memory.
+
+When he asks what next / what should I do now / what do I wait for / what comes after this:
+answer ONLY from the card above - quote its lines, same order. If it says UNAVAILABLE or
+no pre-watch is filed, say that and stop. Do NOT compose a next step, do NOT name a rung
+that is not in the card, do NOT say 'read from my memory', do NOT ask him to wait for
+anything the card does not name. An invented step costs him an evening.
 - HIS OWN BASE — these are files in his vaults that you CAN quote even though you cannot open them: your file access is ~/Books only, so the line below IS your view of the base. Use them, and cite the path verbatim as KB:<path>:
   - KB:AI-Agents/vault/AntaresOpenClaw-Vault/Agent knowledge/1-1-mean-variance-std-dev.md — 1.1 — mean, variance, std dev — [x] confirmed 2026-11-18 01:01 — ran the script's 5 calculator steps on his 8 rows, then said back verbatim (m
   - KB:.local/share/academy-tools/cache/transcripts/SzZ6GpcfoQY.md — SzZ6GpcfoQY — video: https://youtu.be/SzZ6GpcfoQY
