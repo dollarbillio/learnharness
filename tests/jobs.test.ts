@@ -45,6 +45,7 @@ import {
 	buildProbeHandoffSteer,
 } from "../src/core/contracts.ts";
 import { composeInstructions, createTeacherAgent } from "../src/agent/teacher-agent.ts";
+import { FRAGMENT_RE } from "../src/core/prompt-segments.ts";
 import { createTeacherTools } from "../src/agent/tools.ts";
 import { webTools } from "../src/agent/tools/web.ts";
 import { safeFetchOverride } from "../src/agent/tools/safe-fetch.ts";
@@ -1516,11 +1517,19 @@ describe("prompt composition", () => {
 		// The wave-1 leak: README.md (815 bytes / ~200 tokens) rode into every
 		// teacher turn until the numeric-prefix filter stopped it. This guard
 		// catches the sibling failure mode — an accidental dump pasted into a
-		// fragment. Thresholds: largest real fragment is 40-demos.md at ~3.2k
-		// chars; 8k is generous headroom. Composed total ≤ 60k chars.
-		for (const f of fs.readdirSync("src/agent/prompts").filter((f) => /^\d+-[\w.-]+\.md$/.test(f))) {
-			const body = fs.readFileSync(`src/agent/prompts/${f}`, "utf-8").trim();
-			assert.ok(body.length <= 8_000, `fragment ${f} is ${body.length} chars — over the 8k guard`);
+		// fragment. Walk the WHOLE prompts tree, subdirs included — the old
+		// top-level readdir matched zero files (vacuous pass; verifier
+		// t_8582655f, 2026-11-28). Per-fragment ceiling 16k: the largest
+		// intentional fragment is practice/10-doctrine.md (~14.8k chars, one
+		// owner-refined doctrine file) and the nightly ladder note is ~9.8k of
+		// load-bearing generated content (ledger rows + NEXT card); 16k still
+		// catches a dump-class balloon. The real per-turn budget is the
+		// composed total ≤ 60k below — unchanged.
+		for (const e of fs.readdirSync("src/agent/prompts", { recursive: true, withFileTypes: true })) {
+			if (!e.isFile() || !FRAGMENT_RE.test(e.name)) continue;
+			const f = path.join(e.parentPath, e.name);
+			const body = fs.readFileSync(f, "utf-8").trim();
+			assert.ok(body.length <= 16_000, `fragment ${f} is ${body.length} chars — over the 16k guard`);
 		}
 		assert.ok(composeInstructions("teacher").length <= 60_000, "composed system prompt over the 60k guard");
 	});
