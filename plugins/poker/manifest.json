@@ -1,0 +1,11 @@
+{
+  "apiVersion": 1,
+  "id": "poker",
+  "name": "Poker Trainer",
+  "version": "0.1.0",
+  "minAppVersion": "0.4.1",
+  "description": "Learn no-limit hold'em from zero: a mock table with real card graphics, 60-second equity and pot-odds drills, a hand-range grid, and a coach that always shows the arithmetic. Coach answers use your configured model and may incur cost. No real money, no accounts.",
+  "main": "main.js",
+  "backend": "backend.cjs",
+  "styles": "styles.css"
+}

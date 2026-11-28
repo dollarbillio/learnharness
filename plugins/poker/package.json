@@ -1,0 +1,11 @@
+{
+  "name": "@learnharness/poker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Poker Trainer core plugin: mock table, real-math drills, range grid, mastery ladder. Data lives in ~/PokerCamp (host files), not in app bundles.",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
