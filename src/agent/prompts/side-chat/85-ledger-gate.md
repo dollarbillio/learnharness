@@ -11,20 +11,20 @@ Lesson 1.4 — gradient descent (not said back yet)
   link for a rung ABOVE his is the STOP rule, not something to hand out.
 ## NEXT - the ONE source of what he does now and what he waits for
 
-NEXT — generated 2026-11-28 21:41 by what_next.py from your own files.
+NEXT — generated 2026-11-28 21:45 by what_next.py from your own files.
 TEACHER: quote this card verbatim. Never invent a step, never say 'from my memory',
 never name a rung that is not in this card.
 
-WHERE YOU ARE: 1.1 done → 1.2 done → 1.3 done → 1.4 OPEN — its video is below → 1.5 locked → 1.6 locked
-NEXT AUTOMATIC EVENT: tonight every 10 min while you are awake (full sweep 21:20) the grader reads his ledger and refreshes this card.
-WAIT FOR: nothing pending — 1.4 (gradient descent) is the front of the ladder and no exercise is on file for it yet.
+WHERE YOU ARE: 1.1 done → 1.2 done → 1.3 done → 1.4 exercise on file, not done yet → 1.5 locked → 1.6 locked
+NEXT AUTOMATIC EVENT: tonight every 10 min while you are awake (full sweep 21:20) the grader checks whatever you have posted.
+WAIT FOR: nothing. 1.4 (gradient descent) is yours to do next and the exercise is already on file in LearnHarness — ask for the table.
 DO NOW (theory first, 1.4):
 ```
 https://youtu.be/IHZwWFHWa-w
 ```
-THEN (practice, 1.4): run the 200-step loop, say what "nudge" means
+THEN (practice, 1.4): by hand on 8 fresh VHM rows: mean of each column, cov ÷(n−1), corr — the slope the nudge loop hunts is cov ÷ var; say what the sign buys and what it does not
 AFTER 1.4 ticks — the NEXT rung, in order (do not start it early): 1.5 fit A against B = the hedge ratio (regression). Its video is NOT printed here on purpose: it appears in this card the moment 1.4 ticks.
-WHAT THE GRADER LOOKS FOR (1.4): no hand exercise is on file for it yet - the teacher still owes him the table
+WHAT THE GRADER LOOKS FOR (1.4): his own posted numbers (covariance and correlation, matched within tolerance against the key kept off this card) + one sentence saying what that sign lets him bet on and what it does not - the exercise on file: by hand on 8 fresh VHM rows: mean of each column, cov ÷(n−1), corr — the slope the nudge loop hunts is cov ÷ var; say wh
 LINK CHECK: the video above is live.
 KNOWLEDGE BASE: 1.4 is not filed yet — it files itself the day the rung ticks · no notebook yet
 
