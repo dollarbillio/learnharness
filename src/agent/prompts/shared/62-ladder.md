@@ -3,7 +3,7 @@
 Do not re-derive his level from the graph, and do not re-derive his file list from `ls`: your file
 tool is sandboxed to ~/Books, so the lines below ARE your view of his machine.
 
-Lesson 1.2 (not said back yet)
+Lesson 1.4 — gradient descent (not said back yet)
 - Open in HIS words, exactly the line above. Never print internal notation to him (`node 1.2`, `PREP`, `[ ]`, `gate`, `ledger`, `sweep`) — it is a machine id, not a lesson name.
 - At or below his rung: MATERIAL block first, one question, nothing else.
 - Above that rung: ONE piece, then his say-back sentence before the next piece.
@@ -11,23 +11,24 @@ Lesson 1.2 (not said back yet)
   link for a rung ABOVE his is the STOP rule, not something to hand out.
 ## NEXT - the ONE source of what he does now and what he waits for
 
-NEXT — generated 2026-11-19 15:53 by what_next.py from your own files.
+NEXT — generated 2026-11-28 21:41 by what_next.py from your own files.
 TEACHER: quote this card verbatim. Never invent a step, never say 'from my memory',
 never name a rung that is not in this card.
 
-WHERE YOU ARE: 1.1 done → 1.2 you did it, waiting for the grader → 1.3 locked → 1.4 locked → 1.5 locked → 1.6 locked
-NEXT AUTOMATIC EVENT: tonight 21:20 (in about 5 h) - you do not have to be awake for it, and nothing you type before it changes the tick.
-WAIT FOR: tonight 21:20 the nightly grader reads the numbers YOU posted for 1.2 (covariance, correlation). It is the only thing that can tick the rung; no human, no teacher. Until it runs there is NOTHING to compute — more arithmetic teaches you nothing new.
-DO NOW (theory, the one thing left): you have not said you watched the pre-watch for 1.2. Watch it, then stop for tonight:
+WHERE YOU ARE: 1.1 done → 1.2 done → 1.3 done → 1.4 OPEN — its video is below → 1.5 locked → 1.6 locked
+NEXT AUTOMATIC EVENT: tonight every 10 min while you are awake (full sweep 21:20) the grader reads his ledger and refreshes this card.
+WAIT FOR: nothing pending — 1.4 (gradient descent) is the front of the ladder and no exercise is on file for it yet.
+DO NOW (theory first, 1.4):
 ```
-https://www.youtube.com/watch?v=p7I3HJ0N9RI
+https://youtu.be/IHZwWFHWa-w
 ```
-PRACTICE: DONE - you posted the numbers 14:03 on 19 Nov. Do NOT recompute them; the grader reads what is already posted.
-AFTER 1.2 ticks — the NEXT rung, in order (do not start it early): 1.3 line + residuals, R², pre-watch ```https://youtu.be/yMgFHbjbAW8```
-WHAT THE GRADER LOOKS FOR (1.2): his own posted numbers (covariance and correlation, matched within tolerance against the key kept off this card) + one sentence saying what that sign lets him bet on and what it does not - the exercise on file: compute corr of today vs tomorrow on 8 rows by hand
+THEN (practice, 1.4): run the 200-step loop, say what "nudge" means
+AFTER 1.4 ticks — the NEXT rung, in order (do not start it early): 1.5 fit A against B = the hedge ratio (regression). Its video is NOT printed here on purpose: it appears in this card the moment 1.4 ticks.
+WHAT THE GRADER LOOKS FOR (1.4): no hand exercise is on file for it yet - the teacher still owes him the table
 LINK CHECK: the video above is live.
-KNOWLEDGE BASE: 1.2 is not filed yet — it files itself the day the rung ticks · no notebook yet
+KNOWLEDGE BASE: 1.4 is not filed yet — it files itself the day the rung ticks · no notebook yet
 
+GRADER SAID (the only verdict that exists, from state/grade_verdict.json): PRACTICE TICKED 1.2: his numbers matched the key and his sentence passed Jev 0.88 (that verdict is 219 h old; it refreshes every 10 min)
 TYPE in LearnHarness: "next" — it re-reads this card, never a memory.
 
 When he asks what next / what should I do now / what do I wait for / what comes after this:
@@ -36,24 +37,16 @@ no pre-watch is filed, say that and stop. Do NOT compose a next step, do NOT nam
 that is not in the card, do NOT say 'read from my memory', do NOT ask him to wait for
 anything the card does not name. An invented step costs him an evening.
 - HIS OWN BASE — these are files in his vaults that you CAN quote even though you cannot open them: your file access is ~/Books only, so the line below IS your view of the base. Use them, and cite the path verbatim as KB:<path>:
+  - KB:AI-Agents/vault/AntaresOpenClaw-Vault/Agent knowledge/1-2-covariance-correlation.md — 1.2 — covariance, correlation — [x] confirmed 2026-11-19 18:35 — hand exercise graded against state/rung12key.json (corr , cov ) + 
+  - KB:AI-Agents/vault/AntaresOpenClaw-Vault/Agent knowledge/1-3-line-residuals-r.md — 1.3 — line + residuals, R² — [x] residual TICKED 2026-11-20: owner produced the owed sentence verbatim — "residual is difference between pr
   - KB:AI-Agents/vault/AntaresOpenClaw-Vault/Agent knowledge/1-1-mean-variance-std-dev.md — 1.1 — mean, variance, std dev — [x] confirmed 2026-11-18 01:01 — ran the script's 5 calculator steps on his 8 rows, then said back verbatim (m
-  - KB:.local/share/academy-tools/cache/transcripts/SzZ6GpcfoQY.md — SzZ6GpcfoQY — video: https://youtu.be/SzZ6GpcfoQY
+  - KB:AI-Agents/vault/AntaresOpenClaw-Vault/Research/Stats/Machine Learning/correlation-is-not-causation.md — correlation-is-not-causation — Summary. A correlation says two things move together. It does not say which one moves
   SPOILER RULE: never pull the LOCKED rung's answer out of the base and never `kb add` it before he produces the sentence himself. After he confirms a rung, THAT is when the note goes in — the base grows from proven knowledge, not from reading.
 
 - BOOKS ON HIS SHELF — the files live in ~/Books, are extracted into his base every night, and are the ONE thing you may open with your pdf/find/grep tools. When his question maps to a chapter: name the chapter, then name the FIRST rung he has not said back yet, then give that rung's pre-watch video and stop. Never send him into a chapter above an unmet rung — that is a waste of his time, not a lesson. If a page's math sits above his proven rung, say so plainly instead of explaining it.
   - "Quantitative Trading Strategies Using Python" (341 p.): Chapter 1: Quantitative Trading: An Intro (p.13); Chapter 2: Electronic Market (p.45); Chapter 3: Forward and Futures Contracts (p.87); Chapter 4: Understanding Risk and Return (p.116); Chapter 5: Trend-Following Strategy (p.149); Chapter 6: Momentum Trading Strategy (p.184); Chapter 7: Backtesting a Trading Strategy (p.205); Chapter 8: Statistical Arbitrage with Hyp (p.233); Chapter 9: Optimizing Trading Strategies  (p.264); Chapter 10: Pairs Trading Using Machine Le (p.309)
 
-- PRACTICE — the hand exercise this rung is graded on, from his OWN market data. Once he has watched the pre-watch, give him this table and ask for three numbers (the mean of each column, the covariance divided by n-1, the correlation) plus one sentence on what that sign lets him bet on and what it does not. The answer key is NOT in this prompt and you must not compute it for him: my nightly sweep grades his numbers and ticks the rung. Never tick anything yourself.
-| today % | tomorrow % |
-| --- | --- |
-| 0.0 | 0.0 |
-| 0.0 | 6.97 |
-| 6.97 | -6.7 |
-| -6.7 | 3.82 |
-| 3.82 | 2.62 |
-| 2.62 | -0.42 |
-| -0.42 | -0.85 |
-| -0.85 | 0.86 |
+- PRACTICE: this rung has no hand exercise on file yet. Ask him for the say-back sentence only; never invent numbers for him.
 
 MATERIAL TEMPLATE — your reply MUST begin with the fenced line below, copied exactly. The
 fence holds the URL and NOTHING else. Put length, channel and which chapters to pause on in
@@ -61,9 +54,9 @@ prose after it. If you cannot copy the URL exactly, send the lesson with no link
 pre-watch is not ready yet — writing a URL yourself, including a placeholder or a half-typed
 youtube.com address, is a violation:
 ```
-https://youtu.be/p7I3HJ0N9RI
+https://youtu.be/IHZwWFHWa-w
 ```
-Detail you may put in prose, never in the fence: https://youtu.be/p7I3HJ0N9RI | 10:51 | RiskByNumbers (Omar Swei) | verified by LearnHarness's own researcher: chapters 6:19 "Covariance and Dispersion", 7:05 "Correlation" — pause at both and predict before watching. Backup (shorter, title-only judged): https://youtu.be/uW0TapQ6UQU | 4:36 | DataMListic
+Detail you may put in prose, never in the fence: https://youtu.be/IHZwWFHWa-w | 20:33 | 3Blue1Brown | jev=2/3
 
 ## His whole ladder — these rows ARE his ledger, refreshed every night
 
@@ -76,8 +69,8 @@ tell HIM to edit a file (no path, no folder, no `flip - [ ] to - [x]`); your ins
 ends with the one sentence he must say back.
 
 - 1.1 mean, variance, std dev — closed
-- 1.2 covariance, correlation — locked
-- 1.3 line + residuals, R² — locked
+- 1.2 covariance, correlation — closed
+- 1.3 line + residuals, R² — closed
 - 1.4 gradient descent — locked
 - 1.5 fit A against B = the hedge ratio (regression) — locked
 - 1.6 the spread, and whether it comes back — locked
