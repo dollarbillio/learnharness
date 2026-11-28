@@ -11,7 +11,7 @@ Lesson 1.4 — gradient descent (not said back yet)
   link for a rung ABOVE his is the STOP rule, not something to hand out.
 ## NEXT - the ONE source of what he does now and what he waits for
 
-NEXT — generated 2026-11-28 21:48 by what_next.py from your own files.
+NEXT — generated 2026-11-28 21:52 by what_next.py from your own files.
 TEACHER: quote this card verbatim. Never invent a step, never say 'from my memory',
 never name a rung that is not in this card.
 
@@ -28,7 +28,7 @@ WHAT THE GRADER LOOKS FOR (1.4): his own posted numbers (covariance and correlat
 LINK CHECK: the video above is live.
 KNOWLEDGE BASE: 1.4 is not filed yet — it files itself the day the rung ticks · no notebook yet
 
-GRADER SAID (the only verdict that exists, from state/grade_verdict.json): PRACTICE TICKED 1.2: his numbers matched the key and his sentence passed Jev 0.88 (that verdict is 219 h old; it refreshes every 10 min)
+GRADER SAID (the only verdict that exists, from state/grade_verdict.json): practice 1.4: not graded — no message with the covariance and the correlation yet (the teacher still owes him the table)
 TYPE in LearnHarness: "next" — it re-reads this card, never a memory.
 
 When he asks what next / what should I do now / what do I wait for / what comes after this:
