@@ -11,7 +11,7 @@ Lesson 1.4 — gradient descent (not said back yet)
   link for a rung ABOVE his is the STOP rule, not something to hand out.
 ## NEXT - the ONE source of what he does now and what he waits for
 
-NEXT — generated 2026-11-28 21:52 by what_next.py from your own files.
+NEXT — generated 2026-11-28 21:54 by what_next.py from your own files.
 TEACHER: quote this card verbatim. Never invent a step, never say 'from my memory',
 never name a rung that is not in this card.
 
